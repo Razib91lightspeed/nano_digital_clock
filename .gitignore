@@ -1,0 +1,36 @@
+# === OS Generated Files (macOS Specific) ===
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon_
+._*
+.Spotlight-V100
+.Trashes
+
+# === Arduino IDE Temporary Build Files ===
+build/
+bin/
+layout/
+*.html
+*.pre
+*.ex
+*.elf
+*.eep
+*.hex
+*.o
+
+# === PlatformIO & Advanced IDEs (If used later) ===
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+.vscode/
+
+# === Python / Environment Cache (If running local build scripts) ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
